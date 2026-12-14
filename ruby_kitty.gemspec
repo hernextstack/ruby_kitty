@@ -7,7 +7,7 @@ Gem::Specification.new do |spec|
   spec.version = RubyKitty::VERSION
   spec.summary = 'A purrfect Puma startup greeting'
   spec.description = 'RubyKitty displays a cute cat and a ruby when Puma boots in development or test.'
-  spec.authors = ['RubyKitty contributors']
+  spec.authors = ['HerNextStack']
   spec.license = 'MIT'
   spec.required_ruby_version = '>= 3.1'
 
