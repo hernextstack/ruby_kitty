@@ -1,3 +1,5 @@
+---
+
 [RubyKitty] ♡ Starting Puma ♡
 
        ♡  ♡  ♡  ♡  ♡
@@ -22,3 +24,5 @@
           Purrfect!
 
 [RubyKitty] ♡ Puma is ready! ♡
+
+---

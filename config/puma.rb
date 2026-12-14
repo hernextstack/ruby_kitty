@@ -1,9 +1,56 @@
-if ENV.fetch('RAILS_ENV', 'development') != 'production' &&
-   Bundler.load.current_dependencies.any? { |gem| gem.name == 'ruby_kitty' }
+meow() {
+  cat <<'MEOW'
 
-  require 'ruby_kitty'
+  ♡  ♡  ♡  ♡  ♡  ♡  ♡  ♡  ♡
+  Aw, you had me at meow 🐱
+  ♡  ♡  ♡  ♡  ♡  ♡  ♡  ♡  ♡
 
-  after_booted do
-    RubyKitty.render
-  end
-end
+* .  *  .  *  .  *  .  *  .  *  .  *
+
+       *  .  <3  .  *  .  <3
+    .     /\_/\       *      .
+  *      ( ^.^ )   <3      *
+    .     > ^ <       .  *
+       *  .  *  .  *  .
+
+  ~*~*~*~*~*~*~*~*~*~*~*~*~
+
+       .  *  .  *  .  *
+    <3       /\_/\       <3
+       *    ( o.o )    *
+     .       > ^ <       .
+           *  .  *
+
+  *~*~*~*~*~*~*~*~*~*~*~*~*
+
+      *     .     *     .
+   .     <3   <3     *
+        /\_/\    /\_/\
+   *   ( ^.^ )  ( ^.^ )   *
+        > ^ <    > ^ <
+     .     *  <3  *     .
+
+  ~*~*~*~*~*~*~*~*~*~*~*~*~
+
+       *  YOU ARE  *
+      <3  PURRFECT  <3
+
+     .  *  .  *  .  *
+        /\_/\   <3
+       ( ^.^ )
+        > ^ <
+     *  .  *  .  *  .
+
+  * . * . * . * . * . * . *
+
+          <3 <3 <3
+      echo "~ Give me a file to meow! 🐾 ~"
+      echo "*  Here's your ${1} *"
+          <3 <3 <3
+
+  * . * . * . * . * . * . *
+
+  ♡  ♡  ♡  ♡  ♡  ♡  ♡  ♡  ♡
+command cat "$@"
+}
+

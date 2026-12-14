@@ -9,6 +9,7 @@ module RubyKitty
   RED = "\e[38;2;224;17;45m" # Ruby red (#E0112D)
   RESET = "\e[0m"
 
+
   def self.render(io: $stdout, color: io.tty?)
     artwork = File.read(ARTWORK, encoding: 'UTF-8')
     artwork = artwork.gsub('♦', "#{RED}♦#{RESET}") if color
